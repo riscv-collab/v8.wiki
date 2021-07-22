@@ -1,6 +1,6 @@
 _Developer meetings held every other week on Wednesday 6pm Pacific / 9pm Eastern, Thursday 9am China. All are welcome._
 
-**[Zoom link](https://us02web.zoom.us/j/87641510603?pwd=d2NDcWZtdlJhdG5pQ2ZBZHl4Uk1Ndz09)**
+**[Zoom link](https://zoom.com.cn/j/82772400455?pwd=WlhOeGh5LzYyR1NweC9KbUR5VUVqdz09)**
 
 ## Date: 06/09/2021
 

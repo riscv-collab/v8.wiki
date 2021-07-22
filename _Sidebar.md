@@ -19,5 +19,5 @@
   - [How to add a new instruction](How-to-add-a-new-instruction)
 - Community operation
   - [Join our Slack](https://join.slack.com/t/v8-riscv/shared_invite/zt-fvnake5e-HWNJhlHIMYl_3YskPmEGyg)
-  - [Attend the bi-weekly developer meetings: Zoom Meeting](https://us02web.zoom.us/j/87641510603?pwd=d2NDcWZtdlJhdG5pQ2ZBZHl4Uk1Ndz09)
+  - [Attend the bi-weekly developer meetings: Zoom Meeting](https://zoom.com.cn/j/82772400455?pwd=WlhOeGh5LzYyR1NweC9KbUR5VUVqdz09)
   - [Content sharing](Content-sharing)
