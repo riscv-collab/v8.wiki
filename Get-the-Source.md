@@ -36,7 +36,7 @@ fetch v8
 ```
 You can now browse the original v8 code under _$V8_ROOT/v8_.
 
-## Checkout the RISC-V Branch
+## [Optional] Checkout the RISC-V Branch
 
 Since the RISC-V port is been upstream, you can build v8-riscv by upstream source.
 But our Github branch guarantees that RISCV64 can be compiled.
