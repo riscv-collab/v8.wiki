@@ -1,6 +1,26 @@
 _Developer meetings held every other week on Wednesday 6pm Pacific / 9pm Eastern, Thursday 9am China. All are welcome._
 
 **[Zoom link](https://zoom.com.cn/j/82772400455?pwd=WlhOeGh5LzYyR1NweC9KbUR5VUVqdz09)**
+## Date: 07/21/2021
+
+### Minutes
+- Announcements / Community Updates
+  - The intern for RV32G porting quitted and the project on RVI mentorship is reopen for fall-term
+- Projects updates
+  - Derek upstreamed his c-ext patch on gerrit, need to be check and review
+  - Yahan and Ji is working for the design document for V-extension support[link](https://docs.google.com/document/d/1ylrriu-Zt6LIVYVlzhynr4hJuS9t-kGioNHmvAUsrtY)
+  - Yahan upstreamed the WIP patch for V-extension
+
+## Date: 07/07/2021
+
+### Minutes
+- Announcements / Community Updates
+  - RISCV64 support for Node.js has been merged in the 17.0 version
+  - RISCV64 configuration for OpenSSL main and 1.1.1 have been merged
+  - V-extension support is on going by ISCAS PLCT
+- Projects updates
+  - Liuzheng is working on C-extension and uploaded his patch on github riscv64 branch
+  - Node.js on main trunk can be built for RV64G, but regression must be run on RV boards.We still needs proper hardware to support the regression and bug fix.
 
 ## Date: 06/09/2021
 
