@@ -63,7 +63,7 @@ cd $V8_ROOT/v8
 
 Make sure you have followed the [Patch the Chromium Toolchain step](https://github.com/riscv/v8/wiki/Get-the-Source#patch-the-chromium-build-toolchain) on the [Get the Source](https://github.com/riscv/v8/wiki/Get-the-Source) page.
 
-Before build it , we need apply a [patch](https://github.com/v8-riscv/v8-riscv-tools/blob/main/riscv64-cross-build.patch) .By default, the `toolprefix`  of `gcc_toolchain("riscv64")` is set to `riscv64-linux-gnu-`. If your system uses a different RISC-V toolchain prefix, the setting for `toolprefix` needs to be manually updated. For instance, if your RISCV toolchain has the prefix of `riscv64-unknown-linux-gnu`, then make the following changes to `$V8_ROOT/v8/build/toolchain/linux/BUILD.gn`
+Before we build it, we need to apply a [patch](https://github.com/v8-riscv/v8-riscv-tools/blob/main/riscv64-cross-build.patch). By default, the `toolprefix`  of `gcc_toolchain("riscv64")` is set to `riscv64-linux-gnu-`. If your system uses a different RISC-V toolchain prefix, the setting for `toolprefix` needs to be manually updated. For instance, if your RISCV toolchain has the prefix of `riscv64-unknown-linux-gnu`, then make the following changes to `$V8_ROOT/v8/build/toolchain/linux/BUILD.gn`
 ```
 gcc_toolchain("riscv64") {
   toolprefix = "riscv64-unknown-linux-gnu"
