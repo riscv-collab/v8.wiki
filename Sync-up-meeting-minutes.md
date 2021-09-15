@@ -1,6 +1,36 @@
 _Developer meetings held every other week on Wednesday 6pm Pacific / 9pm Eastern, Thursday 9am China. All are welcome._
 
 **[Zoom link](https://zoom.com.cn/j/82772400455?pwd=WlhOeGh5LzYyR1NweC9KbUR5VUVqdz09)**
+## Date: 09/01/2021
+
+### Minutes
+- Announcements / Community Updates
+  - The RV32G porting project on RVI mentorship for fall-term had not issued out due to lacking of propoer candidate.
+  - We can use Sifive Unmatch to do performance at PLCT. Test result.[link](https://github.com/riscv-collab/v8/issues/506) 
+- Projects updates
+  - Fix random crash bug(conversion.js)[link](https://bugs.chromium.org/p/v8/issues/detail?id=12132)
+  - Fix a native debug crash[link](https://bugs.chromium.org/p/v8/issues/detail?id=12124)
+  - Fix a long standing cpu profilier bug[link](https://bugs.chromium.org/p/v8/issues/detail?id=12144)
+  - Yahan is working for the RVV implementation[link](https://docs.google.com/document/d/1ylrriu-Zt6LIVYVlzhynr4hJuS9t-kGioNHmvAUsrtY)
+
+
+## Date: 08/18/2021
+
+### Minutes
+- Projects updates
+  - Fix random crash bug(conversion.js)[link](https://bugs.chromium.org/p/v8/issues/detail?id=12132)
+
+## Date: 08/04/2021
+
+### Minutes
+- Announcements / Community Updates
+  - The intern for RV32G porting quitted and the project on RVI mentorship is reopen for fall-term
+- Projects updates
+  - Derek upstreamed his c-ext patch on gerrit, need to be check and review
+  - Yahan and Ji is working for the design document for V-extension support[link](https://docs.google.com/document/d/1ylrriu-Zt6LIVYVlzhynr4hJuS9t-kGioNHmvAUsrtY)
+  - Yahan upstreamed the WIP patch for V-extension
+
+
 ## Date: 07/21/2021
 
 ### Minutes
