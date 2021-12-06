@@ -1,8 +1,8 @@
-The V8 project uses Google's [`depot_tools`](https://commondatastorage.googleapis.com/chrome-infra-docs/flat/depot_tools/docs/html/depot_tools_tutorial.html#_setting_up) to manage the source code. For this fork, we will first follow [the instructions from v8](https://v8.dev/docs/source-code) and use these tools to retrieve all of the required sources from the core project. Then we will use `git` directly to retrieve the branch with the RISC-V port.
+The V8 project uses Google's [`depot_tools`](https://commondatastorage.googleapis.com/chrome-infra-docs/flat/depot_tools/docs/html/depot_tools_tutorial.html#_setting_up) to manage the source code. Since RISC-V backend now is maintained all over the upstream, the code can be obtained just follow the guide from [here](https://v8.dev/docs/source-code). In short, the steps are:
+
 
 - [Installing `depot_tools`](#installing--depot-tools-)
 - [Checkout V8 Source from Google](#checkout-v8-source-from-google)
-- [Checkout the RISC-V Branch](#checkout-the-risc-v-branch)
 - [Retrieve the matching dependencies](#retrieve-the-matching-dependencies)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
@@ -36,19 +36,6 @@ fetch v8
 ```
 You can now browse the original v8 code under _$V8_ROOT/v8_.
 
-## [Optional] Checkout the RISC-V Branch
-
-Since the RISC-V port is been upstreamed, you can build v8-riscv by upstream source.
-But our Github branch guarantees that RISCV64 can be compiled.
-
-```bash
-cd $V8_ROOT/v8
-git remote add riscv https://github.com/riscv/v8.git
-# or alternatively using ssh
-git remote add riscv git@github.com:riscv/v8.git
-git fetch riscv
-git checkout riscv64
-```
 
 ## Retrieve the matching dependencies
 
