@@ -1,18 +1,16 @@
-Now that our port is upstream, we need to modify our workflow to stay in sync with the upstream changes and streamline our work in this repository. The following is the initial proposal for this workflow. It is a work in progress and feedback, discussion, and changes are encouraged.
+***Now that our port is upstream, we just use the chromium gerrit to track and review the changes to RISCV64 backend. We don't use the github site to make pull request, review and CI check any more.***
 
-## Branches
+## How to file issue for V8 RISCV64
 
-- **master**: Automatically kept in sync with upstream master
-- **riscv64**: Latest version of upstream that passes all RISC-V tests
-  - If all tests pass on master, then sync riscv64 with master automatically
-  - If any tests fail, do not merge master into riscv64; instead open issues for any failures
-- **_other_**: Other development branches in progress
+We use both https://github.com/riscv-collab/v8/issues and https://bugs.chromium.org/p/v8/issues/list to track the RISC-V related issues.
+For any bugs, it would be help to report the error log along with the OS version and V8 commit id.
+Also, any suggestion and feature request is welcome. 
 
 ## Developer Workflow
 
-As all changes will need to be merged upstream, all development branch ultimately need to be based on **master**. However, since there may occasionally be an active bug in **master**, such that the RISC-V tests do not pass, normal development branches should be based off of **riscv64** instead, in order to continue to make progress while someone else fixes the bug in **master**. In that case, the bug in **master** will need to be fixed and the development branch will have to be rebased before opening the upstream review. 
+Everyone who want to contribute code to RISCV64 backend should follow the [Chromium Contributing rules and steps](https://chromium.googlesource.com/chromium/src/+/main/docs/contributing.md). As all changes will need to be merged upstream, all development branch ultimately need to be based on **master**. 
 
-Once a changeset is ready, the developer should locally ensure that it passes all tests for our riscv64 target and if any target-independent code is touched, also verify the tests on x86/ARM. Since the upstream process has proven now to be efficient, we no longer plan to use pull requests in this repository, but to instead review the code directly upstream. For submitting our changes upstream, we follow V8's procedures defined in [Contributing to V8](https://v8.dev/docs/contribute). Once the reive is open, our team members can review it there, as well as request reviews from V8 developers as needed for shared code. A review requires a "LGTM" +1 from a committer responsible for each modified file in order to be merged. The submitter should request or notify reviewers as needed. The easiest way to do this is using the "FIND OWNERS" link at the top right of the review page. You may also need to request someone with the appropriate permissions to trigger the testing via the "Commit-Queue +1". Remember to manually add the `v8_linux64_riscv64_rel_ng` tests via the command line or the "CHOOSE TRY JOBS" link.
+Once a changeset is ready, the developer should locally ensure that it passes all tests for our riscv64 target and if any target-independent code is touched, also verify the tests on x86/ARM. Since the upstream process has proven now to be efficient, we no longer plan to use pull requests in this repository, but to instead review the code directly upstream. For submitting our changes upstream, we follow V8's procedures defined in [Contributing to V8](https://v8.dev/docs/contribute). Once the review is open, our team members can review it there, as well as request reviews from V8 developers as needed for shared code. A review requires a "LGTM" +1 from a committer responsible for each modified file in order to be merged. The submitter should request or notify reviewers as needed. The easiest way to do this is using the "FIND OWNERS" link at the top right of the review page. You may also need to request someone with the appropriate permissions to trigger the testing via the "Commit-Queue +1". Remember to manually add the `v8_linux64_riscv64_rel_ng` tests via the command line or the "CHOOSE TRY JOBS" link.
 
 The simplified summary of this workflow is:
 
@@ -22,15 +20,7 @@ The simplified summary of this workflow is:
 4. Request reviews from required reviewers
 5. Pass CI tests (triggered with Commit-Queue +1)
 
-Note that in this workflow, we never make changes directly to the **master** or **riscv64** branches. Changes to those only come from upstream. **riscv64** is always a subset of **master**: the last version working for RISC-V.
-
 ## Automation
 
-To stay in sync with upstream, and to implement the workflow described above, we need to automate several steps.
+We have a real-time CI system for V8 RISCV64, https://ci.rvperf.org/job/v8-upstream-master/. The regression for "simulator" and "debug" mode is taken every 3 hours for the upstream V8. It helps us to track breaks from the non-riscv64 commits. 
 
-- Automatically sync **master** with upstream
-  - The tool should synchronize as often as possible, with just enough time to run our tests in between
-- When the testing fails, automatically open a new issue, specifying the failure and the upstream commit that caused it
-- If the tests pass, update the **riscv64** branch
-
-The GitHub branch protection settings should be updated to allow only this tool to push to the **master** and **riscv64** branches to ensure that we do not accidentally make changes to those branches.
