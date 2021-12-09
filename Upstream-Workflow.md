@@ -22,5 +22,5 @@ The simplified summary of this workflow is:
 
 ## Automation
 
-We have a real-time CI system for V8 RISCV64, https://ci.rvperf.org/job/v8-upstream-master/. The regression for "simulator" and "debug" mode is taken every 3 hours for the upstream V8. It helps us to track breaks from the non-riscv64 commits. 
+We have a real-time CI system for V8 RISCV64, https://ci.rvperf.org/job/v8-upstream-master/. The regression for "simulator" and "debug" mode is taken every 20 mins for the upstream V8. It helps us to track breaks from the non-riscv64 commits. 
 
