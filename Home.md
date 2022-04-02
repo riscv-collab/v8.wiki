@@ -13,6 +13,7 @@ RISC-V ISA specification is found [here](https://riscv.org/specifications/), and
 - [Simulator build (for developers running on x86)](Simulator-Build)
 - [Run tests](Run-Tests)
 - [Build RPM packages](build-rpm-packages)
+- [Getting-Started-for-RV32G-porting](https://github.com/riscv-collab/v8/wiki/Getting-Started-for-RV32G-porting)
 
 ## Project Management
 - [Project roadmap](Project-Roadmap)
