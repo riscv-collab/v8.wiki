@@ -44,7 +44,7 @@ Trace/breakpoint trap
 
 Yes, now we know a 64bit ld is generated, this is what we need to check and modified in next steps.
 
-* How to get more and more info then? We can use the helpful debug options of d8. 
+* How to get more and more info then? We can use the helpful debug options of d8:
 
 ```
 ./d8 --trace-sim hello.js
