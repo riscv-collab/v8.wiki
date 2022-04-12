@@ -14,6 +14,8 @@ RISC-V ISA specification is found [here](https://riscv.org/specifications/), and
 - [Run tests](Run-Tests)
 - [Build RPM packages](build-rpm-packages)
 - [Getting-Started-for-RV32G-porting](https://github.com/riscv-collab/v8/wiki/Getting-Started-for-RV32G-porting)
+- [How to make the first pull request to RV32G branch](https://github.com/riscv-collab/v8/wiki/RV32G-first-PR-HOWTO)
+- [How to do the monthly rebase to upstream main branch](https://github.com/riscv-collab/v8/wiki/RV32G-monthly-rebase-HOWTO)
 
 ## Project Management
 - [Project roadmap](Project-Roadmap)
