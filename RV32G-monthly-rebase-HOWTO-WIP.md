@@ -1,5 +1,6 @@
 In order to keep the development of RV32G  update with the upstream code base， we plan to do rebase every month. 
-We rebase the RV32G code to a latest stable commit for RISCV64 to keep a good counterpart for the porting. So we should pick a proper commit-id from the "Green" result from https://ci.rvperf.org/view/V8/job/v8-upstream-master/.
+Because we want to keep RV64G a stable and correct counterpart for porting, we should always rebase the RV32G to a commit-id that is OK for RISCV64 backend. We can do this by pick a "green" commit from our daily CI (https://ci.rvperf.org/view/V8/job/v8-upstream-master/).
+
 The process should be as following steps:
  
 1. At the first week of a new month, go to https://ci.rvperf.org/view/V8/job/v8-upstream-master/ to find the latest green CI number from the left side bar and click to enter it.
@@ -20,4 +21,4 @@ git log -p ./test/unittests/compiler/riscv64/*  \
 ./src/diagnostics/riscv64/*  \
 ./src/compiler/backend/riscv64/* 
 ```
-5. after 
+5. make PR for all these changes.
