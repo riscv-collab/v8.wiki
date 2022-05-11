@@ -90,6 +90,22 @@ ninja -C out/riscv64.native.debug -j8
 
 Note, -j8 specifies to use 8 cores for the build and should be adjusted for your build machine.
 
+#### Build with clang
+1. clang need riscv64-gcc-toolchain
+   You can get it on https://github.com/riscv-collab/riscv-gnu-toolchain/tags
+   After download `riscv64-glibc-ubuntu-20.04-nightly-*-nightly.tar.gz`, then `tar xzvf` into `/path/to/riscv64/`.
+2. Checkout tools/clang into origin.main
+```
+$ cd ./tools/clang
+$ git fetch origin
+$ git checkout origin/main
+```
+
+3. gn 
+```
+gn gen out/riscv64.native.debug --args='is_clang=true use_lld=false riscv64_gcc_toolchain_path="/path/to/riscv64"
+riscv64_sysroot="/path/to/sysroot" is_component_build=false is_debug=true target_cpu="riscv64" v8_target_cpu="riscv64" use_goma=false goma_dir="None" treat_warnings_as_errors=false'
+```
 ### Run on QEMU
 
 #### Download QEMU
