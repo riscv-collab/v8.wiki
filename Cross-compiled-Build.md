@@ -104,7 +104,7 @@ $ git checkout origin/main
 3. gn 
 ```
 gn gen out/riscv64.native.debug --args='is_clang=true use_lld=false riscv64_gcc_toolchain_path="/path/to/riscv64"
-riscv64_sysroot="/path/to/sysroot" is_component_build=false is_debug=true target_cpu="riscv64" v8_target_cpu="riscv64" use_goma=false goma_dir="None" treat_warnings_as_errors=false'
+riscv64_sysroot="/path/to/clang/sysroot" is_component_build=false is_debug=true target_cpu="riscv64" v8_target_cpu="riscv64" use_goma=false goma_dir="None" treat_warnings_as_errors=false'
 ```
 ### Run on QEMU
 
