@@ -22,6 +22,11 @@ This page lists the latest test results for different builds. The statistics are
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
+## V8 riscv32 test suite debug 
+| Test Suite | Tests passed (run-rate)| Notes |
+| - | - | - |
+|all| 16810| 45|
+
 ***
 
 # Running on HiFive Unleashed board
@@ -33,21 +38,7 @@ HiFive Unleashed board details:
 | Memory |8GB DDR4 with ECC|
 |OS Version|Fedora Developer Rawhide [Fedora-Developer-Rawhide-20200108.n.0]|
 
-## V8 test suite debug build on hifive
 
-| Test Suite | Tests passed (run-rate)| Notes |
-| - | - | - |
-|cctest|+ 6973/-   2| failed |
-|unittests|+ 3272/- 0|success|
-|mjsunit|+ 5022/-   4|failed|
-|intl|+ 212/-   0|success|
-|message|+ 309/-   0|success|
-|inspector|+ 277/-   0|success|
-|mkgrokdump|+   0/-   0|success|
-|debugger|+ 316/-   0|success|
-|wasm-js|+  61/-   0|success|
-|wasm-spec-tests|+ 174/-   5|failed|
-|wasm-api-tests|+  15/-   0|success|
 ### benchmark
 sunspider
 ```
