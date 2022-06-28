@@ -8,6 +8,7 @@
   - [Project roadmap](Project-Roadmap)
   - [Monthly milestones](Monthly-milestones)
   - [Testing status](Testing-Status)
+  - [Riscv32 test stauts](V8-riscv32-test-suite-status)
   - [Work groups](Work-groups)
   - [[Upstream Workflow]]
 - For Developers
