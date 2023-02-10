@@ -80,7 +80,7 @@ The following commands build an riscv64 executable for v8 . We use `gn` to confi
 gn gen out/riscv64.native.debug --args='is_component_build=false is_debug=true target_cpu="riscv64" v8_target_cpu="riscv64" use_goma=false goma_dir="None" treat_warnings_as_errors=false'
 ```
 
-If the binary is too large. You can add `symbol_level = 1` or `symbol_level = 0` to `./out/riscv64.native.debug/arg.gn`. If symbol_level is 0, it means there is no debug-symbol in binary. Default value is 2.
+If the binary is too large. You can add `symbol_level = 1` or `symbol_level = 0` and `is_debug = false` to `./out/riscv64.native.debug/arg.gn`. If symbol_level is 0, it means there is no debug-symbol in binary. Default value is 2.
 
 
 #### Build with Ninja
@@ -90,7 +90,7 @@ ninja -C out/riscv64.native.debug -j8
 
 Note, -j8 specifies to use 8 cores for the build and should be adjusted for your build machine.
 
-#### Build with clang
+#### Optional-Build with clang
 1. clang need riscv64-gcc-toolchain
    You can get it on https://github.com/riscv-collab/riscv-gnu-toolchain/tags
    After download `riscv64-glibc-ubuntu-20.04-nightly-*-nightly.tar.gz`, then `tar xzvf` into `/path/to/riscv64/`.
