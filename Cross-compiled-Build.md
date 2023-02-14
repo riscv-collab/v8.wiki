@@ -106,7 +106,7 @@ riscv64_sysroot="/path/to/clang/sysroot" is_component_build=false is_debug=true 
 ```
 
 4. **Note** 
-The above referred to clang is build by chromium. If you want use custom clang by add `clang_base_path=/PATH/to/clang-install-dir/` into args.gn which in your build dir.
+The above referred-to clang is built by chromium. If you want to use custom clang adding `clang_base_path=/PATH/to/clang-install-dir/` into args.gn which in your build dir.
 
 ### Run on QEMU
 
