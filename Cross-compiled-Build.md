@@ -108,6 +108,22 @@ riscv64_sysroot="/path/to/clang/sysroot" is_component_build=false is_debug=true 
 4. **Note** 
 The above referred-to clang is built by chromium. If you want to use custom clang adding `clang_base_path=/PATH/to/clang-install-dir/` into args.gn which in your build dir.
 
+refer args.gn
+```
+clang_base_path = "/home/luyahan/clang/"
+riscv_gcc_toolchain_path = "/home/luyahan/riscv64/"
+riscv_sysroot = "/home/luyahan/riscv64/sysroot"
+use_lld = true 
+symbol_level = 0
+is_component_build = false
+is_clang = true
+clang_use_chrome_plugins = false
+target_cpu = "riscv64"
+v8_target_cpu = "riscv64"
+use_goma = false
+goma_dir = "None"
+treat_warnings_as_errors = false
+```
 ### Run on QEMU
 
 #### Download QEMU
