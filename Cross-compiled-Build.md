@@ -94,17 +94,19 @@ Note, -j8 specifies to use 8 cores for the build and should be adjusted for your
 1. clang need riscv64-gcc-toolchain
    You can get it on https://github.com/riscv-collab/riscv-gnu-toolchain/tags
    After download `riscv64-glibc-ubuntu-20.04-nightly-*-nightly.tar.gz`, then `tar xzvf` into `/path/to/riscv64/`.
-2. Checkout tools/clang into origin.main
-```
-$ cd ./tools/clang
-$ git fetch origin
-$ git checkout origin/main
-```
+2. Download patch for build
+- wget https://gist.githubusercontent.com/luyahan/a70e3cebb22ab0af1037b2167c7ec96e/raw/289b6090f24affc60f4e51426be4254c59050910/0001-support-clang.patch
+- mv ./0001-support-clang.patch /PATH/to/v8/build/
+- git apply 0001-support-clang.patch
 
 3. gn 
 ```
-gn gen out/riscv64.native.debug --args='is_clang=true use_lld=false riscv64_gcc_toolchain_path="/path/to/riscv64"
+gn gen out/riscv64.native.debug --args='is_clang=true use_lld=true riscv64_gcc_toolchain_path="/path/to/riscv64"
 riscv64_sysroot="/path/to/clang/sysroot" is_component_build=false is_debug=true target_cpu="riscv64" v8_target_cpu="riscv64" use_goma=false goma_dir="None" treat_warnings_as_errors=false'
+
+4. Note
+The above referred to clang is build by chromium. If you want use custom clang by add `clang_base_path=/PATH/to/clang-install-dir/` into args.gn which in your build dir.
+
 ```
 ### Run on QEMU
 
