@@ -108,7 +108,7 @@ riscv64_sysroot="/path/to/clang/sysroot" is_component_build=false is_debug=true 
 4. **Note** 
 The above referred-to clang is built by chromium. If you want to use custom clang adding `clang_base_path=/PATH/to/clang-install-dir/` into args.gn which in your build dir.
 
-refer args.gn
+referred args.gn
 ```
 clang_base_path = "/home/luyahan/clang/"
 riscv_gcc_toolchain_path = "/home/luyahan/riscv64/"
