@@ -103,11 +103,11 @@ Note, -j8 specifies to use 8 cores for the build and should be adjusted for your
 ```
 gn gen out/riscv64.native.debug --args='is_clang=true use_lld=true riscv64_gcc_toolchain_path="/path/to/riscv64"
 riscv64_sysroot="/path/to/clang/sysroot" is_component_build=false is_debug=true target_cpu="riscv64" v8_target_cpu="riscv64" use_goma=false goma_dir="None" treat_warnings_as_errors=false'
+```
 
 4. Note
 The above referred to clang is build by chromium. If you want use custom clang by add `clang_base_path=/PATH/to/clang-install-dir/` into args.gn which in your build dir.
 
-```
 ### Run on QEMU
 
 #### Download QEMU
