@@ -4,7 +4,7 @@ This article describes how to build and run regression tests of v8 on Android RI
 
 1\. Prepare for build 
 
-Firstly, make sure you can get and build the v8 source code via either "cross compiler build" (https://github.com/riscv-collab/v8/wiki/Cross-compiled-Build) or "Simulator Build"(https://github.com/riscv-collab/v8/wiki/Simulator-Build) way. That means you have proper settings for "depot\_tools", you can fetch v8 source code and the "gn" tool is good. Further reference can be found here[1].
+Firstly, make sure you can get and build the v8 source code via either [cross compiler build](https://github.com/riscv-collab/v8/wiki/Cross-compiled-Build) or [Simulator Build](https://github.com/riscv-collab/v8/wiki/Simulator-Build) way. That means you have proper settings for "depot\_tools", you can fetch v8 source code and the "gn" tool is good. Further reference can be found here[1].
 
 
 
@@ -158,7 +158,7 @@ HOME=$PWD ./bin/launch_cvd -cpus=4 --memory_mb=8192 --gpu_mode=none --vm_manager
 
 3\.4.1 Get clear v8 source code
 
-Download the clear v8 source from https://github.com/v8/v8/releases/tag/, you can choose one that has the same or near tag with the buildable v8 in step 1. After downloading, extract the zip or tgz file into a directory.
+Download the clear v8 source from [here](https://github.com/v8/v8/releases/tag/), you can choose one that has the same or near tag with the buildable v8 in step 1. After downloading, extract the zip or tgz file into a directory.
 
 ```
 wget https://github.com/v8/v8/archive/refs/tags/12.2.267.tar.gz
