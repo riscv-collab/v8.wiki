@@ -32,7 +32,7 @@ RISC-V ISA specification is found [here](https://riscv.org/specifications/), and
 ## RISC-V Backend Design Doc
 - [Understand V8 backend architecture](Understand-V8-backend-architecture)
 - [How to add a new instruction](How-to-add-a-new-instruction)
-- [How to run v8 on Android RISCV64](Run-v8-on-Android-RISCV)
+- [How to run v8 on Android RISCV64](How-to-Run-v8-on-Android-RISCV)
 
 ## Community operation
 
