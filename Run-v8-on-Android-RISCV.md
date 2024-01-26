@@ -193,6 +193,6 @@ Reference:
 
 [3] https://chromium-review.googlesource.com/c/chromium/src/+/4827087
 
-[4] https://chrome-infra-packages.appspot.com/p/chromium/third\_party/android\_toolchain\_canary/android\_toolchain\_canary
+[4] https://chrome-infra-packages.appspot.com/p/chromium/third_party/android_toolchain_canary/android_toolchain_canary
 
 [5] https://ci.android.com/builds/branches/aosp-main/grid?legacy=1
