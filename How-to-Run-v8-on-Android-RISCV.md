@@ -4,7 +4,7 @@ This article describes how to build and run regression tests of v8 on Android RI
 
 1\. Prepare for build 
 
-Firstly, make sure you can get and build the v8 source code via either [cross compiler build](https://github.com/riscv-collab/v8/wiki/Cross-compiled-Build) or [Simulator Build](https://github.com/riscv-collab/v8/wiki/Simulator-Build) way. That means you have proper settings for "depot\_tools", you can fetch v8 source code and the "gn" tool is good. Further reference can be found here[1](https://v8.dev/docs/build).
+Firstly, make sure you can get and build the v8 source code via either [cross compiler build](https://github.com/riscv-collab/v8/wiki/Cross-compiled-Build) or [Simulator Build](https://github.com/riscv-collab/v8/wiki/Simulator-Build) way. That means you have proper settings for "depot\_tools", you can fetch v8 source code and the "gn" tool is good. Further reference can be found here[[1]](https://v8.dev/docs/build).
 
 
 
@@ -14,11 +14,11 @@ This step includes some workaround tips since now Android toolchain supports RIS
 
 2\.1 Download and set up android\_toolchain\_canary NDK 
 
-At the moment, only the canary Android NDK supports RISCV64 [2][3]. So, we just manually download it and copy it into the v8's "third\_party" directory. 
+At the moment, only the canary Android NDK supports RISCV64 [[2]](https://chromium.googlesource.com/chromium/src/+/master/build/config/android/config.gni#118)[[3]](https://chromium-review.googlesource.com/c/chromium/src/+/4827087). So, we just manually download it and copy it into the v8's "third\_party" directory. 
 
 2\.1.1 Download latest android\_toolchain\_canary NDK 
 
-Go to the link android\_canary\_toolchain [4](https://chrome-infra-packages.appspot.com/p/chromium/third_party/android_toolchain_canary/android_toolchain_canary), and click into the hyperlink under "Instance" with the "latest" tag.
+Go to the link android\_canary\_toolchain [[4]](https://chrome-infra-packages.appspot.com/p/chromium/third_party/android_toolchain_canary/android_toolchain_canary), and click into the hyperlink under "Instance" with the "latest" tag.
 
 <img width="418" alt="image" src="https://github.com/riscv-collab/v8/assets/24410810/420a4f4f-d079-4c2d-bc81-f861b159d8ca">
 
@@ -136,7 +136,7 @@ Note: Make sure the host platform you install and run cuttlefish has KVM support
 
 3\.2 Prepare the AOSP files for aosp\_cf\_riscv64\_phone target
 
-Find one of the successfully built aosp\_cf\_riscv64\_phone in the grid of the web page [5], click the "Artifacts" tag and you will get a list view of all the available build output for aosp\_cf\_riscv64\_phone target. To run on cuttlefish, we need download 2 zip files, which are "cvd-host\_package.tar.gz " and " aosp\_cf\_x86\_64\_phone-img-xxxxxx.zip ".
+Find one of the successfully built aosp\_cf\_riscv64\_phone in the grid of the web page [[5]](https://ci.android.com/builds/branches/aosp-main/grid?legacy=1), click the "Artifacts" tag and you will get a list view of all the available build output for aosp\_cf\_riscv64\_phone target. To run on cuttlefish, we need download 2 zip files, which are "cvd-host\_package.tar.gz " and " aosp\_cf\_x86\_64\_phone-img-xxxxxx.zip ".
 
 On your host machine, do the following steps:
 
