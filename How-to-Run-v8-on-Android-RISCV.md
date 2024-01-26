@@ -4,7 +4,7 @@ This article describes how to build and run regression tests of v8 on Android RI
 
 1\. Prepare for build 
 
-Firstly, make sure you can get and build the v8 source code via either [cross compiler build](https://github.com/riscv-collab/v8/wiki/Cross-compiled-Build) or [Simulator Build](https://github.com/riscv-collab/v8/wiki/Simulator-Build) way. That means you have proper settings for "depot\_tools", you can fetch v8 source code and the "gn" tool is good. Further reference can be found here[1].
+Firstly, make sure you can get and build the v8 source code via either [cross compiler build](https://github.com/riscv-collab/v8/wiki/Cross-compiled-Build) or [Simulator Build](https://github.com/riscv-collab/v8/wiki/Simulator-Build) way. That means you have proper settings for "depot\_tools", you can fetch v8 source code and the "gn" tool is good. Further reference can be found here[1](https://v8.dev/docs/build).
 
 
 
@@ -18,7 +18,7 @@ At the moment, only the canary Android NDK supports RISCV64 [2][3]. So, we just 
 
 2\.1.1 Download latest android\_toolchain\_canary NDK 
 
-Go to the link android\_canary\_toolchain [4], and click into the hyperlink under "Instance" with the "latest" tag.
+Go to the link android\_canary\_toolchain [4](https://chrome-infra-packages.appspot.com/p/chromium/third_party/android_toolchain_canary/android_toolchain_canary), and click into the hyperlink under "Instance" with the "latest" tag.
 
 <img width="418" alt="image" src="https://github.com/riscv-collab/v8/assets/24410810/420a4f4f-d079-4c2d-bc81-f861b159d8ca">
 
