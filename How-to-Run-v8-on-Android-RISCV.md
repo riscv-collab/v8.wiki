@@ -65,7 +65,7 @@ Note: Make sure the host platform you install and run cuttlefish has KVM support
 
 3\.2 Prepare the AOSP files for aosp\_cf\_riscv64\_phone target
 
-Find one of the successfully built aosp\_cf\_riscv64\_phone in the grid of the web page [[5]](https://ci.android.com/builds/branches/aosp-main/grid?legacy=1), click the "Artifacts" tag and you will get a list view of all the available build output for aosp\_cf\_riscv64\_phone target. To run on cuttlefish, we need download 2 zip files, which are "cvd-host\_package.tar.gz " and " aosp\_cf\_x86\_64\_phone-img-xxxxxx.zip ".
+Find one of the successfully built aosp\_cf\_riscv64\_phone in the grid of the web page [[2]](https://ci.android.com/builds/branches/aosp-main/grid?legacy=1), click the "Artifacts" tag and you will get a list view of all the available build output for aosp\_cf\_riscv64\_phone target. To run on cuttlefish, we need download 2 zip files, which are "cvd-host\_package.tar.gz " and " aosp\_cf\_x86\_64\_phone-img-xxxxxx.zip ".
 
 On your host machine, do the following steps:
 
@@ -117,11 +117,4 @@ Wait until the test progress bar shows the test is finished. Now we still get a 
 Reference:
 
 [1] https://v8.dev/docs/build
-
-[2] https://chromium.googlesource.com/chromium/src/+/master/build/config/android/config.gni#118
-
-[3] https://chromium-review.googlesource.com/c/chromium/src/+/4827087
-
-[4] https://chrome-infra-packages.appspot.com/p/chromium/third_party/android_toolchain_canary/android_toolchain_canary
-
-[5] https://ci.android.com/builds/branches/aosp-main/grid?legacy=1
+[2] https://ci.android.com/builds/branches/aosp-main/grid?legacy=1
